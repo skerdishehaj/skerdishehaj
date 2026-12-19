@@ -4,7 +4,7 @@
 
 I'm a backend-focused software developer based in **Tirana, Albania**. I work at **CData Software**, where I've been building Java data drivers and API integrations since **April 2023**.
 
-I like turning complex API behavior into clear, useful data access: SQL interfaces, predictable queries, and maintainable backend code.
+I like turning complex API behavior into clear, useful data access: SQL interfaces, predictable queries, and maintainable backend code. Lately I'm also building with AI agents and Claude Code, with credentials from Anthropic and IBM.
 
 **[Portfolio](https://www.skerdi.tech/)** &nbsp; / &nbsp; **[Resume (PDF)](https://www.skerdi.tech/resume/Skerdian_Shehaj_Resume.pdf)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/skerdianshehaj/)** &nbsp; / &nbsp; **[Email](mailto:skerdianshehaj@gmail.com)**
 
@@ -28,6 +28,40 @@ April 2023 - Present
 
 </details>
 
+## AI-assisted engineering
+
+I'm bringing AI agents into how I build: using **Claude Code** to read, change, and test code, and applying prompt design, RAG, and agentic patterns where they make integration work faster and clearer.
+
+**Anthropic · Claude Academy**
+
+[![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/56e0632fc2006ae30bd4938b3fbb0867)
+[![Introduction to Claude Cowork](https://img.shields.io/badge/Introduction_to_Claude_Cowork-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/4c6d77f2b93099da3bba876fbb188e02)
+[![Claude 101](https://img.shields.io/badge/Claude_101-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/8bcf29391cc84e6e84a196cfc1a98c8f)
+
+**IBM SkillsBuild**
+
+[![Make Agentic AI Work for You](https://img.shields.io/badge/Make_Agentic_AI_Work_for_You-0F62FE?style=flat-square)](https://www.credly.com/badges/fb1521d4-08de-4987-9484-b4c916797a31)
+[![Craft Precise Prompts for AI Models](https://img.shields.io/badge/Craft_Precise_Prompts_for_AI_Models-0F62FE?style=flat-square)](https://www.credly.com/badges/78a2e0e3-2b06-40fc-9963-92f52a0e0acc)
+[![AI Fundamentals](https://img.shields.io/badge/AI_Fundamentals-0F62FE?style=flat-square)](https://www.credly.com/badges/9784e531-111f-48bc-be42-bb65a302dbcd)
+[![AI Literacy](https://img.shields.io/badge/AI_Literacy-0F62FE?style=flat-square)](https://www.credly.com/badges/34651a34-529c-4300-8e3a-61768ba13ca4)
+
+<details>
+<summary><strong>What these cover</strong></summary>
+
+| Credential | Issuer | Skills |
+| --- | --- | --- |
+| [Claude Code 101](https://academy.claude.com/verify/56e0632fc2006ae30bd4938b3fbb0867) | Anthropic | Claude Code, subagents, agentic coding |
+| [Introduction to Claude Cowork](https://academy.claude.com/verify/4c6d77f2b93099da3bba876fbb188e02) | Anthropic | Delegating multi-step work to Claude |
+| [Claude 101](https://academy.claude.com/verify/8bcf29391cc84e6e84a196cfc1a98c8f) | Anthropic | Core Claude workflows, prompting |
+| [Make Agentic AI Work for You](https://www.credly.com/badges/fb1521d4-08de-4987-9484-b4c916797a31) | IBM | AI agents, RAG, multi-agent systems, IBM watsonx |
+| [Craft Precise Prompts for AI Models](https://www.credly.com/badges/78a2e0e3-2b06-40fc-9963-92f52a0e0acc) | IBM | Prompt engineering, prompt templates and variables |
+| [AI Fundamentals: Foundations for Understanding AI](https://www.credly.com/badges/9784e531-111f-48bc-be42-bb65a302dbcd) | IBM | Machine learning, neural networks, deep learning, AI ethics |
+| [AI Literacy](https://www.credly.com/badges/34651a34-529c-4300-8e3a-61768ba13ca4) | IBM | Responsible AI, generative AI, data literacy |
+
+All earned December 2026. Each badge links to its public verification page.
+
+</details>
+
 ## Technologies
 
 ![Java](https://img.shields.io/badge/Java-37604a?style=flat-square)
@@ -36,12 +70,14 @@ April 2023 - Present
 ![Docker](https://img.shields.io/badge/Docker-37604a?style=flat-square&logo=docker&logoColor=white)
 ![React](https://img.shields.io/badge/React-37604a?style=flat-square&logo=react&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-37604a?style=flat-square&logo=git&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-37604a?style=flat-square&logo=anthropic&logoColor=white)
 
 | Area | Tools and concepts |
 | --- | --- |
 | Backend | Java, Spring / Spring Boot, JDBC, OOP, design patterns |
 | Data and integrations | SQL, relational databases, REST, SOAP, OData, CRM integrations |
 | Frontend and tooling | React, JavaScript, HTML/CSS, Docker, Git, Jira |
+| AI and agents | Claude Code, Claude Cowork, prompt engineering, AI agents, RAG |
 | Exploring | Azure and cloud tooling |
 
 ## Featured projects
