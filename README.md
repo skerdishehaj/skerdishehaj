@@ -4,7 +4,7 @@
 
 I'm a backend-focused software developer based in **Tirana, Albania**. I work at **CData Software**, where I've been building Java data drivers and API integrations since **April 2023**.
 
-I like turning complex API behavior into clear, useful data access: SQL interfaces, predictable queries, and maintainable backend code. Lately I'm also building with AI agents and Claude Code, with credentials from Anthropic and IBM.
+I like turning complex API behavior into clear, useful data access: SQL interfaces, predictable queries, and maintainable backend code. Lately I'm also building with AI coding agents and LLM workflows, with credentials from Anthropic and IBM.
 
 **[Portfolio](https://www.skerdi.tech/)** &nbsp; / &nbsp; **[Resume (PDF)](https://www.skerdi.tech/resume/Skerdian_Shehaj_Resume.pdf)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/skerdianshehaj/)** &nbsp; / &nbsp; **[Email](mailto:skerdianshehaj@gmail.com)**
 
@@ -30,7 +30,7 @@ April 2023 - Present
 
 ## AI-assisted engineering
 
-I'm bringing AI agents into how I build: using **Claude Code** to read, change, and test code, and applying prompt design, RAG, and agentic patterns where they make integration work faster and clearer.
+I'm bringing AI agents into how I build: using **AI coding agents** to read, change, and test code, and applying prompt design, RAG, and agentic patterns where they make integration work faster and clearer.
 
 **Anthropic · Claude Academy**
 
@@ -70,14 +70,15 @@ All earned December 2026. Each badge links to its public verification page.
 ![Docker](https://img.shields.io/badge/Docker-37604a?style=flat-square&logo=docker&logoColor=white)
 ![React](https://img.shields.io/badge/React-37604a?style=flat-square&logo=react&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-37604a?style=flat-square&logo=git&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-37604a?style=flat-square&logo=anthropic&logoColor=white)
+![AI coding agents](https://img.shields.io/badge/AI_coding_agents-37604a?style=flat-square)
+![LLM workflows](https://img.shields.io/badge/LLM_workflows-37604a?style=flat-square)
 
 | Area | Tools and concepts |
 | --- | --- |
 | Backend | Java, Spring / Spring Boot, JDBC, OOP, design patterns |
 | Data and integrations | SQL, relational databases, REST, SOAP, OData, CRM integrations |
 | Frontend and tooling | React, JavaScript, HTML/CSS, Docker, Git, Jira |
-| AI and agents | Claude Code, Claude Cowork, prompt engineering, AI agents, RAG |
+| AI and agents | AI coding agents, LLM tooling, prompt engineering, RAG, automation |
 | Exploring | Azure and cloud tooling |
 
 ## Featured projects
